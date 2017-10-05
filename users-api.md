@@ -73,7 +73,12 @@ authorized requests should contain a header
 Authentication: Bearer <token>
 ```
 
-if a user needs to reset their password, the following route can be posted to.
+to reset a user's password:
 ```
-its not done yet fuckers
+POST /authentication/reset
+{
+    "email": "test@example.com"
+}
 ```
+
+it should respond with `success` and send the user a link that will redirect to a password reset view.
